@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2025-04-01
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398516
 **Subject:** Consciousness Studies
@@ -192,4 +192,4 @@ Achieving this demands rigorous dedication to the aesthetic principles of the ps
 ***
 
 **Formal Citation:**
-F. Dion, Ph.D. (2024). *The Psycho-Aesthetic Dimension: Structural Integration and Harmonic Equilibrium* (Final 22). TUOS Press. [https://doi.org/10.5281/zenodo.18398516](https://doi.org/10.5281/zenodo.18398516). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
+Dion Fryson, Ph.D. (2024). *The Psycho-Aesthetic Dimension: Structural Integration and Harmonic Equilibrium* (Final 22). TUOS Press. [https://doi.org/10.5281/zenodo.18398516](https://doi.org/10.5281/zenodo.18398516). ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897).
